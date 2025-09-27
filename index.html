@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Africa - Discover the Magic of Africa</title>
+    <meta name="description" content="Experience authentic African adventures with verified service providers, transparent pricing, and secure booking for hotels, tours, and chauffeurs.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Travel Africa</h2>
+                <span class="tribal-pattern"></span>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#destinations" class="nav-link">Destinations</a>
+                <a href="#tours" class="nav-link">Tours</a>
+                <a href="#accommodation" class="nav-link">Accommodation</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <div class="language-selector">
+                    <select id="language-select">
+                        <option value="en">English</option>
+                        <option value="fr">Français</option>
+                        <option value="es">Español</option>
+                        <option value="de">Deutsch</option>
+                        <option value="pt">Português</option>
+                        <option value="ar">العربية</option>
+                    </select>
+                </div>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 data-translate="hero-title">Discover the Magic of Africa</h1>
+            <p data-translate="hero-subtitle">Experience authentic adventures with verified service providers and transparent pricing</p>
+            <div class="hero-buttons">
+                <button class="btn-primary" data-translate="explore-now">Explore Now</button>
+                <button class="btn-secondary" data-translate="watch-video">Watch Video</button>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="African landscape">
+        </div>
+        <!-- Big 5 Scroll Indicator -->
+        <div class="big5-scroll-indicator">
+            <div class="animal-guide lion active" data-page="1">
+                <img src="https://images.unsplash.com/photo-1552410260-0fd9b577afa6?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Lion">
+                <span>Lion</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Destinations Section -->
+    <section id="destinations" class="destinations">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-translate="destinations-title">Explore African Destinations</h2>
+                <p data-translate="destinations-subtitle">From the Serengeti to the Sahara, discover the continent's most breathtaking locations</p>
+            </div>
+            
+            <div class="destinations-grid">
+                <div class="destination-card">
+                    <div class="destination-image">
+                        <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Serengeti National Park">
+                        <div class="rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-text">4.9/5</span>
+                        </div>
+                    </div>
+                    <div class="destination-content">
+                        <h3 data-translate="serengeti-title">Serengeti National Park</h3>
+                        <p data-translate="serengeti-desc">Witness the Great Migration and spot the Big 5 in Tanzania's most famous national park.</p>
+                        <div class="destination-meta">
+                            <span class="price">From $450/night</span>
+                            <span class="location">Tanzania</span>
+                        </div>
+                        <button class="btn-outline" data-translate="learn-more">Learn More</button>
+                    </div>
+                </div>
+
+                <div class="destination-card">
+                    <div class="destination-image">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Victoria Falls">
+                        <div class="rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-text">4.8/5</span>
+                        </div>
+                    </div>
+                    <div class="destination-content">
+                        <h3 data-translate="victoria-falls-title">Victoria Falls</h3>
+                        <p data-translate="victoria-falls-desc">Experience the power of one of the world's largest waterfalls on the Zambia-Zimbabwe border.</p>
+                        <div class="destination-meta">
+                            <span class="price">From $320/night</span>
+                            <span class="location">Zambia/Zimbabwe</span>
+                        </div>
+                        <button class="btn-outline" data-translate="learn-more">Learn More</button>
+                    </div>
+                </div>
+
+                <div class="destination-card">
+                    <div class="destination-image">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Cape Town">
+                        <div class="rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-text">4.9/5</span>
+                        </div>
+                    </div>
+                    <div class="destination-content">
+                        <h3 data-translate="cape-town-title">Cape Town</h3>
+                        <p data-translate="cape-town-desc">Discover South Africa's Mother City with its stunning coastline and vibrant culture.</p>
+                        <div class="destination-meta">
+                            <span class="price">From $280/night</span>
+                            <span class="location">South Africa</span>
+                        </div>
+                        <button class="btn-outline" data-translate="learn-more">Learn More</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Price Comparison Section -->
+    <section id="tours" class="price-comparison">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-translate="price-comparison-title">Transparent Price Comparison</h2>
+                <p data-translate="price-comparison-subtitle">Compare prices across verified providers with no hidden fees</p>
+            </div>
+
+            <div class="comparison-tabs">
+                <button class="tab-btn active" data-tab="hotels" data-translate="hotels">Hotels</button>
+                <button class="tab-btn" data-tab="tours" data-translate="tours">Tours</button>
+                <button class="tab-btn" data-tab="transport" data-translate="transport">Transport</button>
+            </div>
+
+            <div class="comparison-content">
+                <div class="tab-panel active" id="hotels-panel">
+                    <div class="price-cards">
+                        <div class="price-card">
+                            <div class="provider-badge verified">
+                                <i class="fas fa-check-circle"></i>
+                                <span data-translate="verified">Verified</span>
+                            </div>
+                            <h3>Serengeti Safari Lodge</h3>
+                            <div class="price-info">
+                                <span class="price">$450</span>
+                                <span class="period">/night</span>
+                            </div>
+                            <ul class="features">
+                                <li><i class="fas fa-check"></i> <span data-translate="breakfast-included">Breakfast included</span></li>
+                                <li><i class="fas fa-check"></i> <span data-translate="safari-tours">Safari tours included</span></li>
+                                <li><i class="fas fa-check"></i> <span data-translate="wifi">Free WiFi</span></li>
+                            </ul>
+                            <button class="btn-primary" data-translate="book-now">Book Now</button>
+                        </div>
+
+                        <div class="price-card">
+                            <div class="provider-badge verified">
+                                <i class="fas fa-check-circle"></i>
+                                <span data-translate="verified">Verified</span>
+                            </div>
+                            <h3>Victoria Falls Hotel</h3>
+                            <div class="price-info">
+                                <span class="price">$320</span>
+                                <span class="period">/night</span>
+                            </div>
+                            <ul class="features">
+                                <li><i class="fas fa-check"></i> <span data-translate="breakfast-included">Breakfast included</span></li>
+                                <li><i class="fas fa-check"></i> <span data-translate="falls-view">Falls view</span></li>
+                                <li><i class="fas fa-check"></i> <span data-translate="wifi">Free WiFi</span></li>
+                            </ul>
+                            <button class="btn-primary" data-translate="book-now">Book Now</button>
+                        </div>
+
+                        <div class="price-card">
+                            <div class="provider-badge verified">
+                                <i class="fas fa-check-circle"></i>
+                                <span data-translate="verified">Verified</span>
+                            </div>
+                            <h3>Cape Town Resort</h3>
+                            <div class="price-info">
+                                <span class="price">$280</span>
+                                <span class="period">/night</span>
+                            </div>
+                            <ul class="features">
+                                <li><i class="fas fa-check"></i> <span data-translate="breakfast-included">Breakfast included</span></li>
+                                <li><i class="fas fa-check"></i> <span data-translate="ocean-view">Ocean view</span></li>
+                                <li><i class="fas fa-check"></i> <span data-translate="wifi">Free WiFi</span></li>
+                            </ul>
+                            <button class="btn-primary" data-translate="book-now">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="accommodation" class="booking-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-translate="secure-booking-title">Secure Booking System</h2>
+                <p data-translate="secure-booking-subtitle">Book with confidence using our secure payment system</p>
+            </div>
+
+            <div class="booking-form">
+                <div class="form-tabs">
+                    <button class="form-tab active" data-form="accommodation" data-translate="accommodation">Accommodation</button>
+                    <button class="form-tab" data-form="chauffeur" data-translate="chauffeur">Chauffeur</button>
+                </div>
+
+                <div class="form-content">
+                    <form id="booking-form" class="booking-form-content">
+                        <div class="form-group">
+                            <label data-translate="destination">Destination</label>
+                            <select required>
+                                <option value="" data-translate="select-destination">Select Destination</option>
+                                <option value="serengeti">Serengeti National Park</option>
+                                <option value="victoria-falls">Victoria Falls</option>
+                                <option value="cape-town">Cape Town</option>
+                            </select>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label data-translate="check-in">Check-in</label>
+                                <input type="date" required>
+                            </div>
+                            <div class="form-group">
+                                <label data-translate="check-out">Check-out</label>
+                                <input type="date" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label data-translate="guests">Guests</label>
+                                <select required>
+                                    <option value="1">1 Guest</option>
+                                    <option value="2">2 Guests</option>
+                                    <option value="3">3 Guests</option>
+                                    <option value="4">4+ Guests</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label data-translate="rooms">Rooms</label>
+                                <select required>
+                                    <option value="1">1 Room</option>
+                                    <option value="2">2 Rooms</option>
+                                    <option value="3">3 Rooms</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn-primary" data-translate="search-availability">Search Availability</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Providers Section -->
+    <section class="service-providers">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-translate="verified-providers-title">Verified Service Providers</h2>
+                <p data-translate="verified-providers-subtitle">All our partners are thoroughly vetted to ensure quality and prevent scams</p>
+            </div>
+
+            <div class="providers-grid">
+                <div class="provider-card">
+                    <div class="provider-logo">
+                        <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Safari Adventures">
+                    </div>
+                    <h3>Safari Adventures Ltd</h3>
+                    <div class="provider-rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="rating">4.9/5</span>
+                    </div>
+                    <p data-translate="safari-adventures-desc">Specialized in luxury safari experiences across East Africa</p>
+                    <div class="verification-badges">
+                        <span class="badge"><i class="fas fa-shield-alt"></i> <span data-translate="verified">Verified</span></span>
+                        <span class="badge"><i class="fas fa-award"></i> <span data-translate="award-winning">Award Winning</span></span>
+                    </div>
+                </div>
+
+                <div class="provider-card">
+                    <div class="provider-logo">
+                        <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="African Tours">
+                    </div>
+                    <h3>African Tours Co</h3>
+                    <div class="provider-rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="rating">4.8/5</span>
+                    </div>
+                    <p data-translate="african-tours-desc">Comprehensive tour packages covering Southern Africa</p>
+                    <div class="verification-badges">
+                        <span class="badge"><i class="fas fa-shield-alt"></i> <span data-translate="verified">Verified</span></span>
+                        <span class="badge"><i class="fas fa-certificate"></i> <span data-translate="certified">Certified</span></span>
+                    </div>
+                </div>
+
+                <div class="provider-card">
+                    <div class="provider-logo">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Luxury Transport">
+                    </div>
+                    <h3>Luxury Transport SA</h3>
+                    <div class="provider-rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="rating">4.9/5</span>
+                    </div>
+                    <p data-translate="luxury-transport-desc">Premium chauffeur services across major African cities</p>
+                    <div class="verification-badges">
+                        <span class="badge"><i class="fas fa-shield-alt"></i> <span data-translate="verified">Verified</span></span>
+                        <span class="badge"><i class="fas fa-star"></i> <span data-translate="premium">Premium</span></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-translate="reviews-title">What Our Travelers Say</h2>
+                <p data-translate="reviews-subtitle">Real experiences from verified travelers</p>
+            </div>
+
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Sarah Johnson">
+                            <div>
+                                <h4>Sarah Johnson</h4>
+                                <span class="location">New York, USA</span>
+                            </div>
+                        </div>
+                        <div class="review-rating">
+                            <span class="stars">★★★★★</span>
+                        </div>
+                    </div>
+                    <p data-translate="sarah-review">"The Serengeti safari exceeded all expectations. Our guide was knowledgeable and the accommodation was luxurious. Highly recommend!"</p>
+                    <div class="review-meta">
+                        <span class="date">March 2024</span>
+                        <span class="verified-badge"><i class="fas fa-check-circle"></i> <span data-translate="verified-review">Verified</span></span>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Michael Chen">
+                            <div>
+                                <h4>Michael Chen</h4>
+                                <span class="location">London, UK</span>
+                            </div>
+                        </div>
+                        <div class="review-rating">
+                            <span class="stars">★★★★★</span>
+                        </div>
+                    </div>
+                    <p data-translate="michael-review">"Victoria Falls was absolutely breathtaking. The booking process was smooth and the service was impeccable throughout our stay."</p>
+                    <div class="review-meta">
+                        <span class="date">February 2024</span>
+                        <span class="verified-badge"><i class="fas fa-check-circle"></i> <span data-translate="verified-review">Verified</span></span>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Emma Rodriguez">
+                            <div>
+                                <h4>Emma Rodriguez</h4>
+                                <span class="location">Barcelona, Spain</span>
+                            </div>
+                        </div>
+                        <div class="review-rating">
+                            <span class="stars">★★★★★</span>
+                        </div>
+                    </div>
+                    <p data-translate="emma-review">"Cape Town was magical! The city tour and wine tasting experience were highlights of our African adventure."</p>
+                    <div class="review-meta">
+                        <span class="date">January 2024</span>
+                        <span class="verified-badge"><i class="fas fa-check-circle"></i> <span data-translate="verified-review">Verified</span></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2 data-translate="contact-title">Get in Touch</h2>
+                    <p data-translate="contact-subtitle">Have questions? We're here to help make your African adventure unforgettable.</p>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4 data-translate="phone">Phone</h4>
+                                <p>+1 (555) 123-4567</p>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4 data-translate="email">Email</h4>
+                                <p>info@travelafrica.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4 data-translate="office">Office</h4>
+                                <p>Nairobi, Kenya</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <select required>
+                                <option value="" data-translate="select-inquiry">Select Inquiry Type</option>
+                                <option value="booking" data-translate="booking-inquiry">Booking Inquiry</option>
+                                <option value="support" data-translate="support">Support</option>
+                                <option value="partnership" data-translate="partnership">Partnership</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary" data-translate="send-message">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Travel Africa</h3>
+                    <p data-translate="footer-desc">Your gateway to authentic African experiences with verified service providers and transparent pricing.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4 data-translate="quick-links">Quick Links</h4>
+                    <ul>
+                        <li><a href="#destinations" data-translate="destinations">Destinations</a></li>
+                        <li><a href="#tours" data-translate="tours">Tours</a></li>
+                        <li><a href="#accommodation" data-translate="accommodation">Accommodation</a></li>
+                        <li><a href="#contact" data-translate="contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-translate="support">Support</h4>
+                    <ul>
+                        <li><a href="#" data-translate="help-center">Help Center</a></li>
+                        <li><a href="#" data-translate="faq">FAQ</a></li>
+                        <li><a href="#" data-translate="terms">Terms of Service</a></li>
+                        <li><a href="#" data-translate="privacy">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-translate="newsletter">Newsletter</h4>
+                    <p data-translate="newsletter-desc">Subscribe for the latest African travel deals and updates.</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email address">
+                        <button type="submit" class="btn-primary" data-translate="subscribe">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Travel Africa. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Big 5 Animals for Scroll Animation -->
+    <div class="big5-animals">
+        <div class="animal elephant" data-page="2">
+            <img src="https://images.unsplash.com/photo-1564760055775-d63b17a55c44?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Elephant">
+        </div>
+        <div class="animal buffalo" data-page="3">
+            <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Buffalo">
+        </div>
+        <div class="animal leopard" data-page="4">
+            <img src="https://images.unsplash.com/photo-1552410260-0fd9b577afa6?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Leopard">
+        </div>
+        <div class="animal rhino" data-page="5">
+            <img src="https://images.unsplash.com/photo-1564760055775-d63b17a55c44?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Rhino">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
